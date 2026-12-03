@@ -225,3 +225,99 @@ footer {
         max-width: 100%;
     }
 }
+/* =================================
+   NOVO VISUAL - RICK AND MORTY
+================================= */
+
+/* Fundo espacial */
+body {
+    background:
+      radial-gradient(circle at 20% 20%, #263b58 0%, transparent 30%),
+      radial-gradient(circle at 80% 70%, #35134d 0%, transparent 35%),
+      #080d18;
+    color: #f5f5f5;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #101820, #243b55, #101820);
+    border-bottom: 3px solid #97ce4c;
+}
+
+/* Título principal */
+header h1 {
+    color: #97ce4c;
+    text-shadow: 0 0 8px #97ce4c,
+                 0 0 20px #97ce4c;
+}
+
+/* Menu */
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background: #97ce4c;
+    color: #101820;
+}
+
+/* Portal interdimensional */
+.inicio {
+    background:
+      radial-gradient(circle at center,
+      #97ce4c 0%,
+      #287c52 12%,
+      #243b55 35%,
+      #101020 75%);
+    position: relative;
+    isolation: isolate;
+}
+
+.inicio::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border: 8px solid #97ce4c;
+    border-radius: 50%;
+    right: 8%;
+    top: 20%;
+    opacity: 0.35;
+    box-shadow:
+      0 0 20px #97ce4c,
+      inset 0 0 25px #97ce4c;
+    animation: portal 5s linear infinite;
+    z-index: -1;
+}
+
+@keyframes portal {
+    from {
+        transform: rotate(0deg) scale(1);
+    }
+    to {
+        transform: rotate(360deg) scale(1.1);
+    }
+}
+
+/* Títulos das seções */
+section h2 {
+    color: #97ce4c;
+    text-shadow: 0 0 15px #97ce4c;
+}
+
+/* Cartões */
+.cartao {
+    background: linear-gradient(
+        145deg,
+        #243b55,
+        #251044,
+        #101820
+    );
+    border: 2px solid #97ce4c;
+    box-shadow: 0 0 15px #97ce4c44;
+}
+
+.cartao:hover {
+    border
